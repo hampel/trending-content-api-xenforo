@@ -1,0 +1,6 @@
+{"_file":"api_scope.hampel_trending_content_read.txt","global_cache":false,"hash":"dc6a3dd81d14a5188d1274b4db21bd80","version_id":1000011,"version_string":"1.0.0a1"}
+{"_file":"hampel_trendingcontentapi_invalid_parameter.txt","global_cache":false,"hash":"e229076a520cca3bd34295012c401e05","version_id":1000011,"version_string":"1.0.0a1"}
+{"_file":"option.hampelTrendingContentApiDuration.txt","global_cache":false,"hash":"2533c22b8e732efd3f0c9e018f1edd5d","version_id":1000011,"version_string":"1.0.0a1"}
+{"_file":"option.hampelTrendingContentApiOrder.txt","global_cache":false,"hash":"908bc3806a5641a2cb362ce227cae1d5","version_id":1000011,"version_string":"1.0.0a1"}
+{"_file":"option_explain.hampelTrendingContentApiDuration.txt","global_cache":false,"hash":"a0b6427a4c99e9328bb2326b5a5a0003","version_id":1000011,"version_string":"1.0.0a1"}
+{"_file":"option_explain.hampelTrendingContentApiOrder.txt","global_cache":false,"hash":"f429ef31a91ebb1e5066151729689a1a","version_id":1000011,"version_string":"1.0.0a1"}

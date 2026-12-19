@@ -1,0 +1,13 @@
+{
+    "edit_format": "select",
+    "edit_format_params": "hot={{ phrase('trending_result_order.hot') }}\ntop={{ phrase('trending_result_order.top') }}",
+    "data_type": "string",
+    "sub_options": [],
+    "validation_class": "",
+    "validation_method": "",
+    "advanced": false,
+    "default_value": "hot",
+    "relations": {
+        "logging": 17
+    }
+}

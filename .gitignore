@@ -1,0 +1,8 @@
+_data
+_releases/
+vendor/
+.phpunit.cache/
+.phpunit.result.cache
+/.phpstan.cache/
+CLAUDE.local.md
+HISTORY.local.md

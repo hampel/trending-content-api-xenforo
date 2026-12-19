@@ -1,0 +1,23 @@
+{
+    "legacy_addon_id": "",
+    "title": "Trending Content API",
+    "description": "Adds a REST API endpoint that returns the forum's trending content, as ranked by XenForo's own trending content settings.",
+    "version_id": 1000011,
+    "version_string": "1.0.0a1",
+    "dev": "Simon Hampel",
+    "dev_url": "https://xenforo.com/community/members/sim.4264/",
+    "faq_url": "",
+    "support_url": "",
+    "extra_urls": [],
+    "require": {
+        "XF": [
+            2030070,
+            "XenForo 2.3.0+"
+        ],
+        "php": [
+            "7.4.0",
+            "PHP 7.4.0+"
+        ]
+    },
+    "icon": "fa-chart-line"
+}

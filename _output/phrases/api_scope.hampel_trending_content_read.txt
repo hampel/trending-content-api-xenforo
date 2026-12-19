@@ -1,0 +1,1 @@
+Trending content: the threads, media and other content XenForo counts as trending, as the key's user may view it

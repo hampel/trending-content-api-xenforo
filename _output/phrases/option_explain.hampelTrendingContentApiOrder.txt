@@ -1,0 +1,1 @@
+How the trending content API orders results when a request does not say. Hot weighs recent activity more heavily; Top counts all activity within the duration equally.

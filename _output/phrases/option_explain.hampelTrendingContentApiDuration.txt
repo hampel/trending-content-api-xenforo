@@ -1,0 +1,1 @@
+How many days of activity the trending content API counts when a request does not say. This should not exceed the activity log length.
